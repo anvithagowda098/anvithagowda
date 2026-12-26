@@ -45,20 +45,48 @@ const projects = [
       "Identified a gap in affordable campus retail through structured demand research — surveyed 150+ students on style, pricing, and purchase triggers. Translated findings into a curated catalog, iterated on designs and price points through A/B testing, and improved conversion by 20%. Led an 8-member team across sourcing, marketing, and operations from zero to launch.",
     stack: ["D2C Launch", "Agile Development", "A/B Testing", "GTM"],
   },
+  {
+    n: "06",
+    title: "SpendLens",
+    href: "https://github.com/anvithagowda098/spendlens",
+    blurb:
+      "Expense dashboard that turns purchases in several currencies into one clean USD summary, with category totals, top merchants and a what-if exchange rate slider.",
+    stack: ["TypeScript", "React"],
+  },
+  {
+    n: "07",
+    title: "WebStreax",
+    href: "https://github.com/anvithagowda098/web-streax",
+    blurb:
+      "Streak tracker for the websites you want to visit every day: set a target, check in once a day, watch the streak grow.",
+    stack: ["Next.js", "MongoDB", "Tailwind CSS"],
+  },
 ];
 
 const experience = [
   {
-    date: "May 2026 — Present",
-    role: "Open Source Contributor",
-    org: "Kgateway (CNCF)",
-    desc: "Contributing to the kgateway project under CNCF. Active work on documentation and testing infrastructure.",
+    date: "July 2026 — Present",
+    role: "Co-founder & CEO",
+    org: "Obverti",
+    desc: "Building search for the CCTV cameras a building already has: describe a moment in plain words and Obverti finds the clip. I own the product and design, from customer interviews to the working product.",
   },
   {
-    date: "May 2026 — Present",
-    role: "Engineering Intern",
+    date: "July 2026 — September 2026",
+    role: "Product Analyst Intern",
+    org: "Dozee",
+    desc: "Built automated product dashboards tracking utilization, adoption and funnel drop-offs. Interviewed hospital users and internal teams to map workflows, and wrote release notes and product docs.",
+  },
+  {
+    date: "May 2026 — July 2026",
+    role: "Intern, PIU Hassan",
     org: "National Highways Authority of India (NHAI)",
-    desc: "Deployed on an active ₹500+ Cr national highway project under NHAI's PIU Hassan. Operating at the intersection of field execution and project governance — hands-on exposure to project monitoring, contract management, and stakeholder coordination on live infrastructure.",
+    desc: "Supported project management of the ₹500+ Cr Channarayapatna–Hassan Bypass four-laning, coordinating officials, contractors and consultants. Identified a road-safety blackspot at Gorur Circle.",
+  },
+  {
+    date: "May 2026 — July 2026",
+    role: "Open Source Contributor",
+    org: "kgateway (CNCF)",
+    desc: "Wrote and fixed documentation for kgateway, a Kubernetes API gateway.",
   },
   {
     date: "July 2024 — February 2025",
@@ -67,10 +95,10 @@ const experience = [
     desc: "Collaborated with the organising committee to revamp the festival website, resolving prior UI/UX bottlenecks and enabling smooth registrations for 3,000+ attendees.",
   },
   {
-    date: "May 2024 — July 2024",
-    role: "Software Developer",
+    date: "May 2024 — March 2025",
+    role: "Founding Engineer",
     org: "Bytedocker",
-    desc: "Built a responsive React site improving session duration by 20%. Applied lazy loading and state management to cut page load times 35%. Email.js automation reduced response time 70%.",
+    desc: "Built and shipped the company's React website as its first engineer, sped up page loads, and automated client enquiries.",
   },
 ];
 
@@ -131,7 +159,7 @@ export default function Home() {
           style={{ top: "calc(28px + 72px)", animationDelay: "0.3s" }}
         >
           <span className="h-px w-7 bg-[var(--amber)] opacity-60 md:w-9" />
-          APR / 2026
+          DEC / 2026
         </div>
 
         <div className="relative z-10 flex flex-col justify-center pt-28 md:pt-32">
@@ -361,7 +389,7 @@ export default function Home() {
             className="font-serif font-light text-[rgba(212,137,58,0.15)]"
             style={{ fontSize: 72, letterSpacing: "-0.04em" }}
           >
-            05
+            07
           </span>
         </div>
 
