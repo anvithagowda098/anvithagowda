@@ -96,9 +96,9 @@ const experience = [
   },
   {
     date: "May 2024 — March 2025",
-    role: "Founding Engineer",
+    role: "Co-founder",
     org: "Bytedocker",
-    desc: "Built and shipped the company's React website as its first engineer, sped up page loads, and automated client enquiries.",
+    desc: "Co-founded the company. Built and shipped its React website, sped up page loads, and automated client enquiries.",
   },
 ];
 
