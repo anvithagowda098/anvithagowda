@@ -18,12 +18,13 @@ export function Nav() {
           : "border-transparent px-7 py-7 md:px-14"
       }`}
     >
-      <a href="#top" className="font-serif text-xl tracking-wide text-[var(--cream)] no-underline">
+      <a href="/" className="font-serif text-xl tracking-wide text-[var(--cream)] no-underline">
         Anvitha<span className="text-[var(--amber)]">.</span>
       </a>
       <div className="hidden items-center gap-10 md:flex">
         {(
           [
+            ["Blog", "/"],
             ["Work", "#work"],
             ["About", "#about"],
             ["Contact", "#contact"],
