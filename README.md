@@ -1,6 +1,6 @@
 # Anvitha
 
-A blog on a table of moving pins, and a portfolio at `/work`.
+A blog beside a table of moving pins, and a portfolio at `/work`.
 
 - `public/index.html`: the blog, including all of its animation
 - `public/posts.js`: the posts
@@ -8,7 +8,7 @@ A blog on a table of moving pins, and a portfolio at `/work`.
 
 ## Add a post
 
-Open `public/posts.js`, copy a block, and change its `id`, `title`, `date`, `shape` and `body`. Newest goes first. `shape` is a short word that the pins spell beside the title.
+Open `public/posts.js`, copy a block, and change its `id`, `title`, `date`, `intro` and `body`. Newest goes first. `intro` is the line or two shown on the front page.
 
 ## Run it
 
