@@ -1,8 +1,11 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  // The blog is a plain page in public/. The portfolio lives at /work.
+  // Both pages are plain files in public/.
   async rewrites() {
-    return [{ source: "/", destination: "/index.html" }];
+    return [
+      { source: "/", destination: "/index.html" },
+      { source: "/work", destination: "/work.html" },
+    ];
   },
 };
 

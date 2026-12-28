@@ -1,10 +1,12 @@
 # Anvitha
 
-A blog beside a table of moving pins, and a portfolio at `/work`.
+A blog beside a table of moving pins, and work history at `/work`.
 
-- `public/index.html`: the blog, including all of its animation
+- `public/index.html`: the blog
+- `public/work.html`: the work page
 - `public/posts.js`: the posts
-- `app/work/page.tsx`: the portfolio
+- `public/table.js`: the pins, and every shape they make
+- `public/site.css`: the styles for both pages
 
 ## Add a post
 
